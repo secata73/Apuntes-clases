@@ -210,7 +210,7 @@ Requerimientos no funcionales
 4. (seguridad) los datos médicos deben cifrarse confrome a la normativa de protección de datos 
 5. rendimiento: la búsqueda de citas disponibles debe responder en menos de 3 segundos 
 ---
-Proceso de la ingeniería de requerimientos
+Proceso de la ingeniería de requerimientos (levantamiento de requerimientos)
 
 Elicitación: 
 Todas las actividades relacionadas con el descubrimiento de las necesidades reales que el sistema dee satisfacer, mediante entrevistas con: los interesados y los ususarios que se afectan así como el análisis de documentos
@@ -358,12 +358,13 @@ en una reunión entre el cliente y un banco y el equipo de desarrollo , un diagr
 
 --- 
 Diagrama de casos de uso 
+(cómo lo hace)
 Def: Diagrama UML que modela los requerimientos del sistema desde la perspectiva del ususario, mostrando actores, casos de uso y sus relaciones 
 
 Características
 
 tiene un actor (rol que interactúe con el sistma) personita de palito dibujado y actor del sistema externo personita pero con <<sistema>>
-tiene uncaso de uso (óvalo/elipse) y fronttera del sistema rectángulo punteado es el sistema todo lo de adentro le pertenece, asociación (una rayita) es lo que uno actor con caso de uso, inclusión (raya punteada) dice quién incluye a quién, extend flecha punteada dice quien hereda de quién, generalización o una herencia línea con triángulo vacío
+tiene un caso de uso (óvalo/elipse) y fronttera del sistema rectángulo punteado es el **sistema** todo lo de adentro le pertenece, asociación (una rayita)  es lo que uno actor con caso de uso, inclusión (raya punteada) dice quién incluye a quién, extend flecha punteada dice quien hereda de quién, generalización o una herencia línea con triángulo vacío
 tiene relaciones clave
 es puentre 
 
@@ -372,17 +373,18 @@ Un diagrama de casos de uso para un atm identifica claramnete quién interactúa
 
 Actor: cliente del banco
 Actor: Banco (sistema externo)
-Relación: <<include>>, retirar efectivo, siemore incluye "autenticar ususario"
-relación <<extend>>, "imprimir comprobante, extiende opcionalmente cualquier transacción 
+Relación: <<include>>, retirar efectivo, siempre incluye "autenticar ususario" (se requiere siempre)(composición)
+relación <<extend>>, "imprimir comprobante, extiende opcionalmente cualquier transacción (opcional) (herencia)
 
 ![alt text](<WhatsApp Image 2026-11-11 at 6.27.33 PM.jpeg>)
 
-elements diagrmaa de actividad
-
+elements diagrama de actividad
+(cómo lo hace)
+Caso de uso (nombre o lo que parece nombre)
 nodo inicial círculo negro
 Acción rectángulo completo
 flujo de control flecha
-nodo de decisión rombo amarillo
+nodo de decisión rombo amarillo (decisión)
 condiciones de guarda, (pones tu condición) no es como true o falseej en caso de que sea nip incorrecto 3 veces retiene la tarjeta
 ó si no hay saldo suficiente, Mostrar mensaje de error 
 
@@ -390,3 +392,8 @@ condiciones de guarda, (pones tu condición) no es como true o falseej en caso d
 
 
 Cliente
+
+A todo el sistema
+
+
+Difurcación es una barra
